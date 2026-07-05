@@ -1,65 +1,98 @@
-# 👋 Hi, I'm Swaraj Ladke  
+```markdown name=README.md
+# Hi, I'm Swaraj Ladke 👋  
+### AI Systems Engineer • Neural Network Researcher • Full-Stack Builder
 
-🚀 Passionate developer exploring the intersections of **Web Development**, **AI/ML**, and **Cutting-edge Tech**.  
-I love building **innovative projects** that solve real-world problems and experimenting with **creative AI ideas**.  
+I build intelligent software systems at the intersection of **AI research** and **real-world product engineering**.
 
----
-
-## 🛠️ Tech Stack  
-
-**Frontend:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-
-**Backend:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)  
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)  
-
-**Database:**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)  
-
-**Tools & Platforms:**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)  
-![Replit](https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)  
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)  
-![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)  
+My work combines:
+- **Neural network research**
+- **LLM and agentic AI systems**
+- **Production-focused full-stack development**
 
 ---
 
-## 🌟 Featured Projects  
+## 👨‍💻 About Me
 
-- **[Emoify](#)** 🎶 – Emotion-based music recommender using **CNN + OpenCV** to detect user mood and suggest songs.  
-- **[Elora](https://marketplace.visualstudio.com/items?itemName=swarajladke.elora)** ✨ – A glowing **VS Code theme engine** that dynamically changes colors based on code state.  
-- **[CodeLixer](#)** 🛠️ – A **VS Code extension** that auto-corrects code typos in real-time and explains errors.  
+I’m an engineer and researcher focused on designing AI systems that are both innovative and practical.  
+Alongside building software products, I actively explore **neural network architectures**, **continual learning behavior**, and **efficient model design** for real-world applicability.
 
----
-
-## 🚀 Currently Working On  
-
-- **[Agnis AI](#)** 🤖 – Building a **self-adaptive AI assistant** with reasoning, emotional intelligence, and multi-capability integration.  
-- **[Edutwin](#)** 🎓 – Developing an **AI-augmented digital twin** for personalized learning with a professional-grade dashboard.  
+I enjoy turning advanced concepts into working systems with strong engineering foundations.
 
 ---
 
-## 📈 GitHub Stats  
+## 🔬 Research Interests
 
-![Swaraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=swarajladke&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=swarajladke&layout=compact&theme=radical)  
+- Neural network architecture design  
+- Continual learning and forgetting mitigation  
+- Representation learning and model behavior  
+- Efficient AI system design for practical deployment  
+- Bridging research ideas with product-ready implementation  
 
 ---
 
-## 📫 Let's Connect  
+## 🧠 Technical Expertise
 
-- 🌐 Portfolio (https://swarajladke.github.io/portfolio)  
-- 💼 [Devpost](https://devpost.com/swarajladke20)  
-- 🔗 [Azure DevOps](https://dev.azure.com/swarajladke20)  
-- 🖤 [GitHub](https://github.com/swarajladke)  
+### AI / ML Engineering
+- Neural network prototyping and experimentation
+- Retrieval-Augmented Generation (RAG) systems
+- LLM workflow integration and optimization
+- Agentic execution and autonomous AI pipelines
+- Prompt/system behavior design
+
+### Full-Stack Engineering
+- TypeScript/JavaScript application architecture
+- API-driven systems and end-to-end product development
+- Interactive and real-time web application patterns
+- Scalable, modular project structure design
+
+### Engineering Workflow
+- Version control and collaborative Git workflows
+- Documentation-first development
+- Iterative build → evaluate → improve cycles
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**  
+Python • TypeScript • JavaScript • HTML • CSS
+
+**AI/ML**  
+Neural Networks • RAG Pipelines • LLM Applications • Agentic AI Systems
+
+**Web/Product**  
+Modern Frontend Architecture • API Integrations • Real-Time App Patterns
+
+**Practices**  
+System Design • Scalable Code Organization • Open-Source Development
+
+---
+
+## 🎯 Current Focus (2026)
+
+- Advancing neural network research with practical system experiments  
+- Building robust AI-native products powered by LLM workflows  
+- Improving reliability and architecture quality in intelligent software systems  
+
+---
+
+## 🤝 Collaboration
+
+I’m open to collaboration in:
+- Neural network research
+- Applied AI/ML systems
+- LLM product engineering
+- Full-stack AI application development
+
+---
+
+## 📬 Connect
+
+- GitHub: [@swarajladke](https://github.com/swarajladke)
+- LinkedIn: [swarajladke](https://www.linkedin.com/in/swarajladke/)
+- Portfolio: [swarajladke.github.io/portfolio](https://swarajladke.github.io/portfolio/)
+
+---
+
+_Thanks for visiting my profile._
+```
