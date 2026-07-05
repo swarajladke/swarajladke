@@ -1,98 +1,158 @@
-```markdown name=README.md
-# Hi, I'm Swaraj Ladke 👋  
-### AI Systems Engineer • Neural Network Researcher • Full-Stack Builder
+# Hi, I'm Swaraj Ladke 👋
 
-I build intelligent software systems at the intersection of **AI research** and **real-world product engineering**.
+### AI Systems Engineer • Neural Network Researcher • Full-Stack Developer
 
-My work combines:
-- **Neural network research**
-- **LLM and agentic AI systems**
-- **Production-focused full-stack development**
+I build intelligent software systems at the intersection of **AI research** and **production-grade software engineering**.
 
----
+My work focuses on:
 
-## 👨‍💻 About Me
-
-I’m an engineer and researcher focused on designing AI systems that are both innovative and practical.  
-Alongside building software products, I actively explore **neural network architectures**, **continual learning behavior**, and **efficient model design** for real-world applicability.
-
-I enjoy turning advanced concepts into working systems with strong engineering foundations.
+- 🧠 Neural Network Research
+- 🤖 LLM & Agentic AI Systems
+- ⚡ Full-Stack Product Development
+- 🔬 Applied AI Engineering
 
 ---
 
-## 🔬 Research Interests
+# 👨‍💻 About Me
 
-- Neural network architecture design  
-- Continual learning and forgetting mitigation  
-- Representation learning and model behavior  
-- Efficient AI system design for practical deployment  
-- Bridging research ideas with product-ready implementation  
+I'm an AI Systems Engineer and independent Neural Network Researcher passionate about building intelligent systems that combine cutting-edge research with real-world engineering.
 
----
+Alongside developing production-ready applications, I explore:
 
-## 🧠 Technical Expertise
+- Neural network architectures
+- Continual learning
+- Representation learning
+- Efficient AI systems
+- Intelligent software architecture
 
-### AI / ML Engineering
-- Neural network prototyping and experimentation
-- Retrieval-Augmented Generation (RAG) systems
-- LLM workflow integration and optimization
-- Agentic execution and autonomous AI pipelines
-- Prompt/system behavior design
-
-### Full-Stack Engineering
-- TypeScript/JavaScript application architecture
-- API-driven systems and end-to-end product development
-- Interactive and real-time web application patterns
-- Scalable, modular project structure design
-
-### Engineering Workflow
-- Version control and collaborative Git workflows
-- Documentation-first development
-- Iterative build → evaluate → improve cycles
+My goal is to bridge the gap between research ideas and deployable AI products.
 
 ---
 
-## 🧰 Tech Stack
+# 🔬 Research Interests
 
-**Languages**  
-Python • TypeScript • JavaScript • HTML • CSS
-
-**AI/ML**  
-Neural Networks • RAG Pipelines • LLM Applications • Agentic AI Systems
-
-**Web/Product**  
-Modern Frontend Architecture • API Integrations • Real-Time App Patterns
-
-**Practices**  
-System Design • Scalable Code Organization • Open-Source Development
+- Neural Network Architecture Design
+- Continual Learning & Forgetting Mitigation
+- Representation Learning
+- Efficient AI System Design
+- LLM Reasoning & Agentic Workflows
+- Research-to-Production AI Systems
 
 ---
 
-## 🎯 Current Focus (2026)
+# 🧠 Technical Expertise
 
-- Advancing neural network research with practical system experiments  
-- Building robust AI-native products powered by LLM workflows  
-- Improving reliability and architecture quality in intelligent software systems  
+## AI / Machine Learning
 
----
-
-## 🤝 Collaboration
-
-I’m open to collaboration in:
-- Neural network research
-- Applied AI/ML systems
-- LLM product engineering
-- Full-stack AI application development
+- Neural Network Design & Experimentation
+- Large Language Model Applications
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI Systems
+- Prompt Engineering
+- AI Workflow Optimization
+- AI Product Engineering
 
 ---
 
-## 📬 Connect
+## Full-Stack Development
 
-- GitHub: [@swarajladke](https://github.com/swarajladke)
-- LinkedIn: [swarajladke](https://www.linkedin.com/in/swarajladke/)
-- Portfolio: [swarajladke.github.io/portfolio](https://swarajladke.github.io/portfolio/)
+- Production-Grade Web Applications
+- REST APIs
+- Modern Frontend Architecture
+- Backend System Design
+- Real-Time Applications
+- Database Integration
+- Modular Software Architecture
 
 ---
 
-_Thanks for visiting my profile._
-```
+## Engineering Workflow
+
+- Git & GitHub
+- Documentation-Driven Development
+- Scalable Project Architecture
+- Testing & Debugging
+- Rapid Prototyping
+- Research-Oriented Development
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+---
+
+### AI / ML
+
+- Neural Networks
+- Deep Learning
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models
+- Agentic AI
+- AI System Design
+
+---
+
+### Web & Product Engineering
+
+- React
+- Flask
+- Node.js
+- REST APIs
+- MongoDB
+- Real-Time Applications
+- Modern Frontend Development
+
+---
+
+### Development Practices
+
+- System Design
+- Scalable Code Architecture
+- Open Source Development
+- Clean Code
+- Documentation
+- Git Workflows
+
+---
+
+# 🚀 Current Focus
+
+- 🔬 Advancing Neural Network Research
+- 🤖 Building AI-Native Products
+- 🧠 Developing Intelligent Agent Systems
+- ⚙️ Improving Reliability of AI Software
+- 📚 Publishing AI Research
+- 🚀 Creating Production-Ready AI Applications
+
+---
+
+# 🤝 Open to Collaborate On
+
+- Neural Network Research
+- Applied AI Projects
+- LLM Engineering
+- AI Product Development
+- Full-Stack AI Applications
+- Open Source AI
+
+---
+
+# 📫 Connect With Me
+
+- 🌐 Portfolio: https://swarajladke.github.io/portfolio/
+- 💼 LinkedIn: https://www.linkedin.com/in/swarajladke/
+- 💻 GitHub: https://github.com/swarajladke
+
+---
+
+## ⭐ Thanks for visiting my profile!
+
+If you like my work, feel free to ⭐ my repositories or connect with me. I'm always interested in collaborating on innovative AI and software engineering projects.
